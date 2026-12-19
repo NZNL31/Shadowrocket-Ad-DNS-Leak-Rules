@@ -1,11 +1,11 @@
 {
-  "source_build_time": "UTC 2026-12-17 23:02:31",
-  "ad_rules": 57881,
+  "source_build_time": "UTC 2026-12-18 23:02:17",
+  "ad_rules": 58244,
   "allow_rules": 0,
   "proxy_rules": 373,
   "by_type": {
     "ad.list": {
-      "DOMAIN-SUFFIX": 57881
+      "DOMAIN-SUFFIX": 58244
     },
     "unban.list": {},
     "proxy.list": {
@@ -14,7 +14,7 @@
     }
   },
   "ip_rules_excluded": 145,
-  "source_lines": 58430,
+  "source_lines": 58793,
   "dropped": 2,
   "unknown_policy": 0
 }
